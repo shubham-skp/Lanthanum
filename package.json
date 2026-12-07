@@ -1,0 +1,26 @@
+{
+  "name": "sample",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "SkyOut#9232",
+  "license": "ISC",
+  "description": "Sample discord bot with slash commands in discord.js. Made by SkyOut#9232",
+  "dependencies": {
+    "@discordjs/builders": "^0.13.0",
+    "@discordjs/rest": "^0.4.1",
+    "cpu-stat": "^2.0.1",
+    "discord-api-types": "^0.32.0",
+    "discord.js": "^13.6.0",
+    "dotenv": "^16.0.0",
+    "moment": "^2.29.3",
+    "moment-duration-format": "^2.3.2",
+    "node-fetch": "^2.6.7",
+    "node-html-parser": "^5.3.3",
+    "python-shell": "^3.0.1",
+    "request": "^2.88.2"
+  }
+}
